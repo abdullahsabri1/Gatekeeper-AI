@@ -1,0 +1,10 @@
+# Ignore local environment variable files containing secret keys
+.env
+
+# Ignore Python runtime cache directories
+__pycache__/
+app/__pycache__/
+
+# Ignore virtual environments if you have one
+venv/
+.venv/
